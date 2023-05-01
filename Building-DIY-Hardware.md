@@ -1,0 +1,45 @@
+-----------
+Parts 
+-----------
+1x NES controller extension cable  
+1x ESP32 DevKitC  
+
+NOTE: Some NES controller extension cables lack the pins for D3 and D4, these are required for PowerPad and Zapper modes.   
+If your cable lacks these pins and you require these modes, you can open the female socket to re-organise the pins or use a cable with more internal wires as necessary.  
+
+------------------
+Instructions 
+------------------
+1. Cut the NES controller extension cable in half and keep the socket end.
+
+1. Strip 4cm of outer insulation from the NES controller extension cable.
+
+4. Strip the wires shown on the diagram below, use a multimeter to test which wire colour responds to which pin for your cable.
+
+5. Crimp the wires with female Dupont terminals and connect them to the IO pins shown below, or solder them directly to the pins of the ESP32 DevKit
+
+-------------
+Pin map
+-------------
+NOTE: Colour is a guideline only, and some NES extension cables may use different colours for each wire.  
+
+ESP32   |   Zapper   |  (Colour)     
+--------|------------|--------------
+5V      |   5V       |  (Red)          
+GND     |   GND      |  (White)        
+23      |   D0       |  (-)    
+22      |   Clock    |  (-)     
+21      |   D3       |  (-)    
+19      |   D4       |  (-)     
+23      |   D1       |  (-)    
+
+
+```
+      .--               
+GND --|O \     
+CL <- |O O\ -- +5V    
+D0 <- |O O| <- D3     
+D1 -> |O O| <- D4          
+      '---'       
+```
+
