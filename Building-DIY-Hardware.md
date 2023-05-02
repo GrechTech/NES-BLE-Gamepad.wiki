@@ -23,15 +23,15 @@ Pin map
 -------------
 NOTE: Colour is a guideline only, and some NES extension cables may use different colours for each wire.  
 
-ESP32   |   Zapper   |  (Colour)     
+ESP32   |  NES port  |  (Colour)     
 --------|------------|--------------
-5V      |   5V       |  (Red)          
-GND     |   GND      |  (White)        
-23      |   D0       |  (-)    
-22      |   Clock    |  (-)     
-21      |   D3       |  (-)    
-19      |   D4       |  (-)     
-23      |   D1       |  (-)    
+5V      |   5V       |  (Blue)          
+GND     |   GND      |  (Green)        
+23      |   D0       |  (Yellow)    
+22      |   Clock    |  (Orange)     
+21      |   D3       |  (Brown)    
+19      |   D4       |  (Black)     
+18      |   D1       |  (Red)    
 
 
 ```
