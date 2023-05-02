@@ -22,7 +22,7 @@ Instructions
 Pin map
 -------------
 NOTE: Colour is a guideline only, and some NES extension cables may use different colours for each wire.  
-NOTE: Use the 3.3V output of the ESP32 to input to the 5V pin of the NES port, Zappers & pads will operate fine at 3.3V with no risk of damage. Using 5V would introduce risk of damaging the ESP32's IO ports, which while technically 5V tolerant, should not be run like that for extended periods of time.  
+NOTE: Use the 3.3V output of the ESP32 to input to the 5V pin of the NES port, Zappers & pads will operate fine at 3.3V with no risk of damage. Using 5V would introduce risk of damaging the ESP32's IO ports, which while technically 5V tolerant, should not be used with 5V outputs for extended periods of time.  
 
 ESP32   |  NES port  |  (Colour)     
 --------|------------|--------------
