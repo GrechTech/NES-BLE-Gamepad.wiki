@@ -1,7 +1,8 @@
 -----------
 Software
 -----------
-https://github.com/GrechTech/NES-BLE-Gamepad/wiki/Setting-up-the-build-environment
+[Setting up the build environment](https://github.com/GrechTech/NES-BLE-Gamepad/wiki/Setting-up-the-build-environment  )
+
 -----------
 Parts 
 -----------
