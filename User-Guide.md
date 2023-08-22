@@ -1,12 +1,10 @@
 # Output Modes
 ## Game Pad Bluetooth Mode
-Device will appear as "NES Game Pad".  
 Device will appear with 2 main buttons, corresponding to NES buttons A and B.  
 Device will appear with 2 secondary buttons, corresponding to NES buttons Start and Select.  
 Device will use the HAT switch for the NES D-PAD.  
 
 ## Power Pad Bluetooth Mode
-Device will appear as "NES Power Pad".  
 Device will appear with 12 main buttons, corresponding to the 12 buttons of the Power Pad.  
 No other outputs are utilised. 
 
