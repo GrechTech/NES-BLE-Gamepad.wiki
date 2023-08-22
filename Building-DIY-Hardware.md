@@ -1,4 +1,8 @@
 -----------
+Software
+-----------
+https://github.com/GrechTech/NES-BLE-Gamepad/wiki/Setting-up-the-build-environment
+-----------
 Parts 
 -----------
 1x NES controller extension cable  
